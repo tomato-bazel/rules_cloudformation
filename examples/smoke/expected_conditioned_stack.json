@@ -14,10 +14,10 @@
   "Mappings": {
     "EnvConfig": {
       "development": {
-        "RootDomain": "savvifi.dev"
+        "RootDomain": "example.dev"
       },
       "production": {
-        "RootDomain": "savvifi.com"
+        "RootDomain": "example.com"
       }
     }
   },

@@ -12,8 +12,8 @@ load("//cloudformation:stack.bzl", "cfn_find_in_map", "cfn_ref")
 cloudformation_mapping(
     name = "EnvironmentConfig",
     mapping = json.encode({
-        "development": {"RootDomain": "savvifi.dev"},
-        "production": {"RootDomain": "savvifi.com"},
+        "development": {"RootDomain": "example.dev"},
+        "production": {"RootDomain": "example.com"},
     }),
 )
 

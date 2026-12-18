@@ -247,8 +247,8 @@ cloudformation_parameter(
 cloudformation_mapping(
     name = "EnvConfig",
     mapping = json.encode({
-        "development": {"RootDomain": "savvifi.dev"},
-        "production": {"RootDomain": "savvifi.com"},
+        "development": {"RootDomain": "example.dev"},
+        "production": {"RootDomain": "example.com"},
     }),
 )
 
@@ -381,8 +381,8 @@ cloudformation_parameter(
 cloudformation_mapping(
     name = "JoinEnvConfig",
     mapping = json.encode({
-        "development": {"RootDomain": "savvifi-dev"},
-        "production": {"RootDomain": "savvifi-com"},
+        "development": {"RootDomain": "example-dev"},
+        "production": {"RootDomain": "example-com"},
     }),
 )
 
