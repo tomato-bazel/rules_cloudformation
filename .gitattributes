@@ -1,0 +1,2 @@
+cloudformation/defs.bzl linguist-generated
+cloudformation/cfn_types.bzl linguist-generated
