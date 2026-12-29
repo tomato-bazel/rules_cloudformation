@@ -1,7 +1,7 @@
 # Use a remote-fetched JDK for the assembler java_binary so the
 # build doesn't depend on host JAVA_HOME.
-build --java_runtime_version=remotejdk_21
-build --tool_java_runtime_version=remotejdk_21
+build --java_runtime_version=remotejdk_25
+build --tool_java_runtime_version=remotejdk_25
 
 # ⛔ WITHOUT THESE, CI CANNOT RESOLVE THIS MODULE'S OWN DEPENDENCY.
 #
