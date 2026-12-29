@@ -1,7 +1,8 @@
+<!-- Generated from //docs:README.md.tmpl. Edit that file, then: bazel run //docs:module_readme.write -->
 # rules_cloudformation
 
 Bazel rules for AWS CloudFormation templates — schema-derived typed
-Bazel rules via [`rules_jsonschema`](https://github.com/fastverk/rules_jsonschema),
+Bazel rules via [`rules_jsonschema`](https://github.com/tomato-bazel/rules_jsonschema),
 plus a Java-based linter via [`rules_java`](https://github.com/bazelbuild/rules_java).
 Each CFN resource type becomes a typed Bazel rule with one `attr.*`
 per JSON Schema property.
@@ -34,7 +35,7 @@ schema can't describe: graph aggregation, cross-stack reference
 resolution, and `bazel run` wrappers around `aws cloudformation
 deploy`. Codegen goes through rules_jsonschema's plugin contract —
 see that repo's
-[`plugin_contract.md`](https://github.com/fastverk/rules_jsonschema/blob/main/jsonschema/plugin_contract.md)
+[`plugin_contract.md`](https://github.com/tomato-bazel/rules_jsonschema/blob/main/jsonschema/plugin_contract.md)
 if you want to swap a plugin for one of your own.
 
 ## Status: v0.10.0
@@ -296,7 +297,7 @@ Deferred to v0.2 / v0.3 (see [docs/ROADMAP.md](docs/ROADMAP.md)):
 
 ## Planned architecture
 
-Mirrors [`rules_docker_compose`](https://github.com/fastverk/rules_docker_compose):
+Mirrors [`rules_docker_compose`](https://github.com/tomato-bazel/rules_docker_compose):
 
 - **Hand-written rules** (will be re-exported by
   `cloudformation/defs.bzl`):
@@ -349,17 +350,17 @@ context).
 
 ## Install
 
-`.bazelrc`:
+Add the registry to `.bazelrc`. Bazel asks registries in order, so keep it first:
 
 ```
-common --registry=https://raw.githubusercontent.com/fastverk/bazel-registry/main/
+common --registry=https://registry.tbzl.dev/
 common --registry=https://bcr.bazel.build/
 ```
 
-`MODULE.bazel`:
+Then in `MODULE.bazel`:
 
-```python
-bazel_dep(name = "rules_cloudformation", version = "0.2.0")
+```starlark
+bazel_dep(name = "rules_cloudformation", version = "0.10.1")
 ```
 
 `rules_jsonschema`, `rules_java`, `rules_jvm_external`, and
